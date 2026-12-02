@@ -205,7 +205,7 @@
     />
 
     <p class="hero__caption">
-      Image source:
+      Source:
       <a
         href="https://kaiju-no8.net/"
         target="_blank"
